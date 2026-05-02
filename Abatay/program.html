@@ -1,0 +1,448 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Program & Opportunities – SAC Human Services</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;0,700;1,400;1,500&family=Outfit:wght@300;400;500;600;700&display=swap" rel="stylesheet" />
+
+  <link rel="stylesheet" href="css/program.css" />
+</head>
+<body>
+
+  <!-- ===== NAV ===== -->
+  <nav class="nav" id="nav">
+    <div class="nav__inner">
+      <div class="nav__brand" onclick="navigateTo('home')">
+        <div class="nav__crest">
+          <img src="images/saclogo.webp" alt="Saint Anthony's College Logo" class="nav__crest-logo" />
+        </div>
+        <div>
+          <div class="nav__title">Saint Anthony's College</div>
+          <div class="nav__sub">Human Services</div>
+        </div>
+      </div>
+
+      <div class="nav__menu">
+        <span class="nav__link" data-page="home" onclick="navigateTo('home')">Home</span>
+        <span class="nav__link" data-page="about" onclick="navigateTo('about')">About</span>
+        <span class="nav__link active" data-page="program" onclick="navigateTo('program')">Program</span>
+        <span class="nav__link" data-page="gallery" onclick="navigateTo('gallery')">Gallery</span>
+        <span class="nav__link" data-page="contact" onclick="navigateTo('contact')">Contact</span>
+      </div>
+
+      <a class="btn btn--primary btn--sm nav__apply" href="apply-now.html">Apply Now</a>
+
+      <button class="nav__hamburger" id="hamburger" onclick="toggleMobile()">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </nav>
+
+  <div class="mobile-overlay" id="mobileOverlay">
+    <span class="mobile-overlay__link" onclick="navigateTo('home')">Home</span>
+    <span class="mobile-overlay__link" onclick="navigateTo('about')">About</span>
+    <span class="mobile-overlay__link" onclick="navigateTo('program')">Program</span>
+    <span class="mobile-overlay__link" onclick="navigateTo('gallery')">Gallery</span>
+    <span class="mobile-overlay__link" onclick="navigateTo('contact')">Contact</span>
+    <a class="btn btn--gold" href="apply-now.html">Apply Now</a>
+  </div>
+
+  <!-- ========================= PROGRAM ========================= -->
+  <div class="page-header">
+    <img
+      src="images/section.webp"
+      alt="Saint Anthony's College, San Jose, Camarines Sur"
+      class="page-header__image"
+    />
+    <div class="page-header__bg"></div>
+    <div class="container page-header__container">
+      <p class="page-header__crumb"><a href="index.html">Home</a> › Program</p>
+      <h1 class="page-header__title">Program & Opportunities</h1>
+      <div class="page-header__line"></div>
+    </div>
+  </div>
+
+  <section class="section section--cream">
+    <div class="container">
+      <div class="program-intro reveal">
+        <span class="label label--center">Program Overview</span>
+        <h2 class="heading heading--md">Building Foundations for Meaningful Careers</h2>
+        <p class="subtext program-intro__subtext">
+          A four-year program equipping students with knowledge in social welfare, community development, counseling, and organizational leadership through balanced coursework and supervised field experience.
+        </p>
+      </div>
+    </div>
+  </section>
+
+  <section class="section section--white">
+    <div class="container">
+      <div class="section__header section__header--center reveal">
+        <span class="label label--center">Curriculum</span>
+        <h2 class="heading heading--md">What You'll Learn</h2>
+      </div>
+
+      <div class="reveal">
+        <div class="tabs__nav">
+          <button class="tabs__btn active" onclick="switchTab(event,'y1')">Year 1</button>
+          <button class="tabs__btn" onclick="switchTab(event,'y2')">Year 2</button>
+          <button class="tabs__btn" onclick="switchTab(event,'y3')">Year 3</button>
+          <button class="tabs__btn" onclick="switchTab(event,'y4')">Year 4</button>
+        </div>
+
+        <div class="tabs__content active" id="y1">
+          <div class="course-grid">
+            <div class="course-item"><span class="course-item__code">HS 101</span><span class="course-item__name">Introduction to Human Services</span></div>
+            <div class="course-item"><span class="course-item__code">HS 102</span><span class="course-item__name">Foundations of Social Welfare</span></div>
+            <div class="course-item"><span class="course-item__code">PSY 101</span><span class="course-item__name">General Psychology</span></div>
+            <div class="course-item"><span class="course-item__code">SOC 101</span><span class="course-item__name">Introduction to Sociology</span></div>
+            <div class="course-item"><span class="course-item__code">ENG 101</span><span class="course-item__name">Academic Communication</span></div>
+            <div class="course-item"><span class="course-item__code">ETH 101</span><span class="course-item__name">Ethics in Human Services</span></div>
+          </div>
+        </div>
+
+        <div class="tabs__content" id="y2">
+          <div class="course-grid">
+            <div class="course-item"><span class="course-item__code">HS 201</span><span class="course-item__name">Community Organization & Development</span></div>
+            <div class="course-item"><span class="course-item__code">HS 202</span><span class="course-item__name">Case Management Strategies</span></div>
+            <div class="course-item"><span class="course-item__code">PSY 201</span><span class="course-item__name">Developmental Psychology</span></div>
+            <div class="course-item"><span class="course-item__code">HS 203</span><span class="course-item__name">Group Dynamics & Facilitation</span></div>
+            <div class="course-item"><span class="course-item__code">RES 201</span><span class="course-item__name">Research Methods in Social Sciences</span></div>
+            <div class="course-item"><span class="course-item__code">HS 204</span><span class="course-item__name">Crisis Intervention Techniques</span></div>
+          </div>
+        </div>
+
+        <div class="tabs__content" id="y3">
+          <div class="course-grid">
+            <div class="course-item"><span class="course-item__code">HS 301</span><span class="course-item__name">Program Planning & Evaluation</span></div>
+            <div class="course-item"><span class="course-item__code">HS 302</span><span class="course-item__name">Counseling Fundamentals</span></div>
+            <div class="course-item"><span class="course-item__code">HS 303</span><span class="course-item__name">Social Policy & Advocacy</span></div>
+            <div class="course-item"><span class="course-item__code">HS 304</span><span class="course-item__name">Cultural Competence in Practice</span></div>
+            <div class="course-item"><span class="course-item__code">HS 305</span><span class="course-item__name">Field Practicum I</span></div>
+            <div class="course-item"><span class="course-item__code">HS 306</span><span class="course-item__name">Nonprofit Management</span></div>
+          </div>
+        </div>
+
+        <div class="tabs__content" id="y4">
+          <div class="course-grid">
+            <div class="course-item"><span class="course-item__code">HS 401</span><span class="course-item__name">Advanced Field Practicum II</span></div>
+            <div class="course-item"><span class="course-item__code">HS 402</span><span class="course-item__name">Capstone Research Project</span></div>
+            <div class="course-item"><span class="course-item__code">HS 403</span><span class="course-item__name">Leadership in Human Services</span></div>
+            <div class="course-item"><span class="course-item__code">HS 404</span><span class="course-item__name">Professional Ethics Seminar</span></div>
+            <div class="course-item"><span class="course-item__code">HS 405</span><span class="course-item__name">Community Immersion Project</span></div>
+            <div class="course-item"><span class="course-item__code">HS 406</span><span class="course-item__name">Comprehensive Review & Exam</span></div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section section--cream">
+    <div class="container">
+      <div class="section__header section__header--center reveal">
+        <span class="label label--center">Learning Outcomes</span>
+        <h2 class="heading heading--md">Skills You'll Develop</h2>
+      </div>
+
+      <div class="outcomes-grid">
+        <div class="card outcome-card reveal">
+          <div class="outcome-card__num">01</div>
+          <h4 class="outcome-card__title">Critical Analysis</h4>
+          <p class="outcome-card__desc">Evaluate social issues using evidence-based frameworks and interdisciplinary perspectives.</p>
+        </div>
+
+        <div class="card outcome-card reveal reveal-delay-1">
+          <div class="outcome-card__num">02</div>
+          <h4 class="outcome-card__title">Ethical Practice</h4>
+          <p class="outcome-card__desc">Apply professional ethics to complex situations with integrity and care.</p>
+        </div>
+
+        <div class="card outcome-card reveal reveal-delay-2">
+          <div class="outcome-card__num">03</div>
+          <h4 class="outcome-card__title">Community Engagement</h4>
+          <p class="outcome-card__desc">Design and implement community-based programs addressing real needs.</p>
+        </div>
+
+        <div class="card outcome-card reveal">
+          <div class="outcome-card__num">04</div>
+          <h4 class="outcome-card__title">Communication</h4>
+          <p class="outcome-card__desc">Communicate effectively with diverse populations across professional contexts.</p>
+        </div>
+
+        <div class="card outcome-card reveal reveal-delay-1">
+          <div class="outcome-card__num">05</div>
+          <h4 class="outcome-card__title">Research Literacy</h4>
+          <p class="outcome-card__desc">Conduct and interpret social research to inform best practices.</p>
+        </div>
+
+        <div class="card outcome-card reveal reveal-delay-2">
+          <div class="outcome-card__num">06</div>
+          <h4 class="outcome-card__title">Leadership & Advocacy</h4>
+          <p class="outcome-card__desc">Lead initiatives and advocate for policies promoting social justice.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section section--maroon">
+    <div class="container">
+      <div class="section__header section__header--center reveal">
+        <span class="label label--white label--center">Career Paths</span>
+        <h2 class="heading heading--md heading--white">Where This Degree Takes You</h2>
+      </div>
+
+      <div class="careers-grid">
+        <div class="career-card reveal">
+          <div class="career-card__icon">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+              <path d="M20.84 4.61a5.5 5.5 0 00-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 00-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 000-7.78z"></path>
+            </svg>
+          </div>
+          <h4 class="career-card__title">Social Worker</h4>
+          <p class="career-card__desc">Support individuals and families through counseling and case management.</p>
+        </div>
+
+        <div class="career-card reveal reveal-delay-1">
+          <div class="career-card__icon">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+              <path d="M17 21v-2a4 4 0 00-4-4H5a4 4 0 00-4 4v2"></path>
+              <circle cx="9" cy="7" r="4"></circle>
+              <path d="M23 21v-2a4 4 0 00-3-3.87"></path>
+              <path d="M16 3.13a4 4 0 010 7.75"></path>
+            </svg>
+          </div>
+          <h4 class="career-card__title">Community Dev. Officer</h4>
+          <p class="career-card__desc">Lead grassroots programs that uplift communities.</p>
+        </div>
+
+        <div class="career-card reveal reveal-delay-2">
+          <div class="career-card__icon">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+              <circle cx="12" cy="12" r="10"></circle>
+              <path d="M8 14s1.5 2 4 2 4-2 4-2"></path>
+              <line x1="9" y1="9" x2="9.01" y2="9"></line>
+              <line x1="15" y1="9" x2="15.01" y2="9"></line>
+            </svg>
+          </div>
+          <h4 class="career-card__title">Youth Counselor</h4>
+          <p class="career-card__desc">Guide young people through mentorship programs.</p>
+        </div>
+
+        <div class="career-card reveal">
+          <div class="career-card__icon">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+              <rect x="2" y="7" width="20" height="14" rx="2"></rect>
+              <path d="M16 21V5a2 2 0 00-2-2h-4a2 2 0 00-2 2v16"></path>
+            </svg>
+          </div>
+          <h4 class="career-card__title">NGO Program Manager</h4>
+          <p class="career-card__desc">Design and manage humanitarian programs at scale.</p>
+        </div>
+
+        <div class="career-card reveal reveal-delay-1">
+          <div class="career-card__icon">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+              <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"></path>
+            </svg>
+          </div>
+          <h4 class="career-card__title">Policy Advocate</h4>
+          <p class="career-card__desc">Influence legislation protecting vulnerable populations.</p>
+        </div>
+
+        <div class="career-card reveal reveal-delay-2">
+          <div class="career-card__icon">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+              <path d="M22 10v6M2 10l10-5 10 5-10 5z"></path>
+              <path d="M6 12v5c3 3 9 3 12 0v-5"></path>
+            </svg>
+          </div>
+          <h4 class="career-card__title">Academic Researcher</h4>
+          <p class="career-card__desc">Advance knowledge through graduate studies.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section section--white">
+    <div class="container">
+      <div class="split reveal">
+        <div class="split__text">
+          <span class="label">Admissions</span>
+          <h2 class="heading heading--md">How to Enroll</h2>
+          <p>Joining the BSHS program is straightforward. Follow these steps to begin your journey:</p>
+
+          <div class="steps">
+            <div class="step">
+              <div class="step__num">1</div>
+              <div>
+                <div class="step__title">Submit Your Application</div>
+                <div class="step__desc">Complete the online form with your personal and academic information.</div>
+              </div>
+            </div>
+
+            <div class="step">
+              <div class="step__num">2</div>
+              <div>
+                <div class="step__title">Provide Requirements</div>
+                <div class="step__desc">Submit transcript, good moral certificate, and ID photos.</div>
+              </div>
+            </div>
+
+            <div class="step">
+              <div class="step__num">3</div>
+              <div>
+                <div class="step__title">Attend the Interview</div>
+                <div class="step__desc">Brief interview with the admissions committee.</div>
+              </div>
+            </div>
+
+            <div class="step">
+              <div class="step__num">4</div>
+              <div>
+                <div class="step__title">Confirm & Enroll</div>
+                <div class="step__desc">Pay the enrollment fee and secure your slot.</div>
+              </div>
+            </div>
+          </div>
+
+          <div class="enroll-cta">
+            <a class="btn btn--primary" href="apply-now.html">
+              Apply Now
+              <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5">
+                <path d="M5 12h14M12 5l7 7-7 7"></path>
+              </svg>
+            </a>
+          </div>
+        </div>
+
+        <div class="split__img">
+          <img src="images/campus%20enrollment%20photo%20(1).webp" alt="Campus Enrollment Photo" class="split__img-real" />
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== FOOTER ===== -->
+  <footer class="footer" id="footer">
+    <div class="footer__bg"></div>
+
+    <div class="footer__top">
+      <div class="container">
+        <div class="footer__grid">
+          <div>
+            <div class="footer__brand">Saint Anthony's College</div>
+            <p class="footer__tagline">Empowering community leaders through the Bachelor of Science in Human Services program at 2026.</p>
+            <div class="footer__socials">
+              <a class="footer__social" href="https://www.facebook.com/sac.sanjose.antique" target="_blank" rel="noopener noreferrer" aria-label="Visit Saint Anthony's College on Facebook">
+                <svg viewBox="0 0 24 24" fill="currentColor" width="15" height="15">
+                  <path d="M24 12.073c0-6.627-5.373-12-12-12s-12 5.373-12 12c0 5.99 4.388 10.954 10.125 11.854v-8.385H7.078v-3.47h3.047V9.43c0-3.007 1.792-4.669 4.533-4.669 1.312 0 2.686.235 2.686.235v2.953H15.83c-1.491 0-1.956.925-1.956 1.874v2.25h3.328l-.532 3.47h-2.796v8.385C19.612 23.027 24 18.062 24 12.073z"></path>
+                </svg>
+              </a>
+              <a class="footer__social footer__social--browser" href="https://www.sac.edu.ph/#gsc.tab=0" target="_blank" rel="noopener noreferrer" aria-label="Visit the Saint Anthony's College website">
+                <svg viewBox="0 0 24 24" fill="currentColor" width="15" height="15">
+                  <defs>
+                    <mask id="footer-chrome-mask">
+                      <rect width="24" height="24" fill="#fff"></rect>
+                      <circle cx="12" cy="12" r="4" fill="#000"></circle>
+                      <path d="M12 12h10" stroke="#000" stroke-width="1.8" stroke-linecap="round"></path>
+                      <path d="M12 12L6.9 20.8" stroke="#000" stroke-width="1.8" stroke-linecap="round"></path>
+                      <path d="M12 12L6.9 3.2" stroke="#000" stroke-width="1.8" stroke-linecap="round"></path>
+                    </mask>
+                  </defs>
+                  <circle cx="12" cy="12" r="10" mask="url(#footer-chrome-mask)"></circle>
+                  <circle cx="12" cy="12" r="2.9"></circle>
+                </svg>
+              </a>
+              <a class="footer__social footer__social--portal" href="https://sac.campus-erp.com/Student/Login.php" target="_blank" rel="noopener noreferrer" aria-label="Open the Saint Anthony's College student portal">
+                <svg viewBox="0 0 24 24" fill="none" width="18" height="18" aria-hidden="true">
+                  <circle cx="12" cy="12" r="9.25" stroke="currentColor" stroke-width="1.8"></circle>
+                  <path fill="currentColor" d="M4.65 9.1A8.1 8.1 0 017.2 6.6c.34.36.82.58 1.36.58h.68c.5 0 .9.4.9.9 0 .34-.2.65-.5.8l-.7.34c-.5.24-.82.74-.82 1.3 0 .8.65 1.45 1.45 1.45h.35c.48 0 .9.36.96.84l.15 1.11c.08.58-.29 1.13-.86 1.27l-.95.24c-.49.12-.83.56-.83 1.06v1.32A8.12 8.12 0 014.65 9.1z"></path>
+                  <path fill="currentColor" d="M12.9 3.95a8.12 8.12 0 016.5 4.34h-2.04c-.6 0-1.14.33-1.42.86l-.42.8c-.2.38-.6.62-1.03.62h-.68c-.66 0-1.19-.53-1.19-1.19 0-.45.26-.87.67-1.07l.42-.2c.38-.18.63-.57.63-1V5.7c0-.65-.3-1.27-.8-1.67l-.64-.08z"></path>
+                  <path fill="currentColor" d="M20.03 12.95a8.13 8.13 0 01-4.82 6.4v-1.62c0-.72.58-1.3 1.3-1.3h.41c.54 0 1.03-.32 1.25-.81l.43-.95c.26-.58.83-.95 1.43-.95v-.77z"></path>
+                </svg>
+              </a>
+            </div>
+          </div>
+
+          <div>
+            <h4 class="footer__heading">Quick Links</h4>
+            <span class="footer__link" onclick="navigateTo('home')">Home</span>
+            <span class="footer__link" onclick="navigateTo('about')">About</span>
+            <span class="footer__link" onclick="navigateTo('program')">Program</span>
+            <span class="footer__link" onclick="navigateTo('gallery')">Gallery</span>
+            <span class="footer__link" onclick="navigateTo('contact')">Contact</span>
+          </div>
+
+          <div>
+            <h4 class="footer__heading">Contact</h4>
+            <div class="footer__contact">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+                <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0118 0z"></path>
+                <circle cx="12" cy="10" r="3"></circle>
+              </svg>
+              <span>San Jose, Antique 5700</span>
+            </div>
+            <div class="footer__contact">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+                <path d="M22 16.92v3a2 2 0 01-2.18 2 19.79 19.79 0 01-8.63-3.07 19.5 19.5 0 01-6-6 19.79 19.79 0 01-3.07-8.67A2 2 0 014.11 2h3a2 2 0 012 1.72 12.84 12.84 0 00.7 2.81 2 2 0 01-.45 2.11L8.09 9.91a16 16 0 006 6l1.27-1.27a2 2 0 012.11-.45 12.84 12.84 0 002.81.7A2 2 0 0122 16.92z"></path>
+              </svg>
+              <span>+63 (054) 881-2345</span>
+            </div>
+            <div class="footer__contact">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+                <path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"></path>
+                <polyline points="22,6 12,13 2,6"></polyline>
+              </svg>
+              <span>bshs@sac.edu.ph</span>
+            </div>
+          </div>
+
+          <div>
+            <h4 class="footer__heading">Newsletter</h4>
+            <p class="footer__tagline footer__tagline--newsletter">Stay updated on program news and events.</p>
+            <form class="footer__newsletter" id="newsletterForm">
+              <input type="email" id="newsletterEmail" name="newsletterEmail" placeholder="Enter your email" required />
+              <button type="submit">Subscribe</button>
+            </form>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="footer__bottom">
+      <div class="container">© 2026 Saint Anthony's College · BSHS Department · All rights reserved.</div>
+    </div>
+  </footer>
+
+  <!-- ===== SUBSCRIPTION MODAL ===== -->
+  <div class="modal-overlay" id="subscribeModal">
+    <div class="modal-box" role="dialog" aria-modal="true" aria-labelledby="subscribeModalTitle">
+      <button class="modal-close" id="subscribeModalCloseBtn" aria-label="Close subscription modal">&times;</button>
+
+      <div class="modal-icon">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5">
+          <path d="M20 6L9 17l-5-5"></path>
+        </svg>
+      </div>
+
+      <h3 class="modal-title" id="subscribeModalTitle">Subscribed</h3>
+      <p class="modal-text">Thank you for subscribing. We'll keep you updated with program news and events.</p>
+
+      <button class="modal-btn" id="subscribeModalOkBtn">OK</button>
+    </div>
+  </div>
+
+  <!-- ===== BACK TO TOP ===== -->
+  <button type="button" class="back-to-top" id="backToTopBtn" aria-label="Back to top">
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round">
+      <path d="M12 19V5"></path>
+      <path d="M5 12l7-7 7 7"></path>
+    </svg>
+  </button>
+
+  <script src="javascript/program.js"></script>
+</body>
+</html>
